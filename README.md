@@ -1,89 +1,113 @@
 # Hi there 👋, I'm Gurnadar Kaur
 
-### 💻 Computer Science Engineering Student | 🛡️ Cybersecurity Enthusiast | 🤖 AI & Machine Learning Learner
+### 💻 Computer Science Engineering Student | 🌐 Web & Software Development Enthusiast | 🛡️ Cybersecurity Enthusiast | 🤖 AI/ML Learner
 
-I'm a B.Tech Computer Science student passionate about building secure systems, solving real-world problems, and continuously learning new technologies.
+I'm a B.Tech Computer Science and Engineering student passionate about building practical software solutions, developing secure applications, and exploring emerging technologies.
 
-Currently, I'm focused on **Cybersecurity**, **Network Security**, **Ethical Hacking**, and **Artificial Intelligence** while strengthening my software development skills through projects, internships, and hackathons.
+I'm particularly interested in **Web Development, Software Engineering, Cybersecurity, and Artificial Intelligence**. I enjoy learning new technologies, working on projects, solving real-world problems, and continuously improving my technical skills.
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 B.Tech in Computer Science & Engineering
-* 🛡️ Interested in Cybersecurity and Ethical Hacking
-* 🤖 Learning Artificial Intelligence & Machine Learning
-* 🌐 Exploring Networking and Cloud Security
-* 💡 Love participating in Hackathons and Technical Competitions
-* 📚 Always learning something new
+- 🎓 B.Tech in Computer Science & Engineering
+- 🌐 Interested in Web Development and Software Engineering
+- 💻 Exploring Full-Stack Development and Building Web Applications
+- 🛡️ Interested in Cybersecurity, Network Security, and Ethical Hacking
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 💡 Enthusiastic about Hackathons and Technical Competitions
+- 📚 Always eager to learn, build, and grow.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Programming Languages
+- Python
+- C
+- C++
+- JavaScript
+- SQL
+- HTML & CSS
 
-* Python
-* C
-* C++
-* HTML
-* CSS
-* PHP
+### Web & Software Development
+- React.js
+- Next.js
+- Node.js
+- Express.js
+- REST APIs
+- MongoDB
+- MySQL
+- PostgreSQL
 
 ### Cybersecurity
+- Network Security
+- Vulnerability Assessment
+- Linux Basics
+- Wireshark
+- Nmap
+- Burp Suite
+- OWASP Top 10
 
-* Network Security
-* Vulnerability Assessment
-* Linux Basics
-* Wireshark
-* Nmap
-* Burp Suite
-* OWASP Top 10
+### AI & Machine Learning
+- Python
+- NumPy
+- Pandas
+- Scikit-learn (Learning)
+- AI-powered Application Development
 
-### AI & Data
-
-* Python
-* NumPy
-* Pandas
-* Scikit-learn (Learning)
-
-### Tools
-
-* Git
-* GitHub
-* VS Code
-* Linux
-* MySQL
+### Tools & Platforms
+- Git & GitHub
+- VS Code
+- Linux
+- Postman
+- Docker
 
 ---
 
-## 📌 Currently Working On
+## 💻 Featured Projects
 
-* 🔐 Cybersecurity Projects
-* 🌐 Network Design & Simulation
-* 🤖 AI/ML Projects
-* 🚩 Capture The Flag (CTF) Challenges
-* 📖 Improving Data Structures & Algorithms
+### 🔐 SecureVoice – Secure Communication Application
+- Developed a secure communication application using Node.js, Express.js, MongoDB, and EJS.
+- Implemented encryption-based security mechanisms to protect communication data.
+- Explored secure application development and data protection.
+
+### 🤖 PrepWise AI – AI-Powered Placement Preparation Platform
+- Developed an AI-powered platform focused on placement and interview preparation.
+- Designed features to help users improve their interview readiness and preparation experience.
+- Explored the integration of AI capabilities into practical web applications.
+
+---
+
+## 📌 Currently Exploring
+
+- 🌐 Full-Stack Web Development
+- 💻 Software Development and Application Design
+- 🔐 Web Application Security
+- 🤖 AI-powered Applications
+- 🚩 Capture The Flag (CTF) Challenges
+- 📖 Data Structures and Algorithms
 
 ---
 
 ## 🌱 Currently Learning
 
-* Penetration Testing
-* Advanced Networking
-* Web Security
-* Machine Learning
-* Cloud Security
-* DevSecOps
+- Advanced React.js and Next.js
+- Backend Development and REST APIs
+- Software Engineering Concepts
+- Penetration Testing
+- Advanced Networking
+- Machine Learning
+- Cloud Security
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Experience
 
-* 🥇 Participated in multiple Hackathons
-* 🛡️ Completed Cybersecurity Training & Workshops
-* 💻 Built academic and personal software projects
-* 🌱 Consistently expanding technical skills through self-learning
+- 🥇 Participated in multiple Hackathons and Technical Competitions
+- 🛡️ Completed Cybersecurity Training and Workshops
+- 💻 Built academic and personal software development projects
+- 🌱 Continuously improving technical and problem-solving skills
 
 ---
 
@@ -102,12 +126,11 @@ Currently, I'm focused on **Cybersecurity**, **Network Security**, **Ethical Hac
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/Gurnadarkaur471
-* LinkedIn: https://www.linkedin.com/in/gurnadarkaur/
+- **GitHub:** https://github.com/Gurnadarkaur471
+- **LinkedIn:** https://www.linkedin.com/in/gurnadarkaur/
 
 ---
 
 ### 💭 Quote
 
-> "The best way to predict the future is to build it."
-
+> "The best way to predict the future is to build it."</blockquote>
